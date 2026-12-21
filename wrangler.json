@@ -1,0 +1,22 @@
+{
+  "name": "hardcoreserver",
+  "main": "worker.js",
+  "compatibility_date": "2026-08-12",
+  "vars": {
+    "SERVER": "play2.eternalzero.cloud:45191"
+  },
+  "durable_objects": {
+    "bindings": [
+      { 
+        "name": "EAGLER_PROXY",
+        "class_name": "EaglerProxy"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["EaglerProxy"]
+    }
+  ]
+}
